@@ -35,3 +35,8 @@ Review the dry-run command; add --apply only if you choose to modify that client
 - **Claude Code**: the [documented statusline](https://code.claude.com/docs/en/statusline) supplies five-hour/seven-day percentages and reset timestamps on eligible plans after a response. `claude_snapshot` normalizes only these fields. Actual statusline installation and account testing pending; no changes to current user settings.
 - **Google Antigravity**: [statusline metadata](https://antigravity.google/docs/cli/statusline/) has eligible model-group quota windows. `antigravity_status_snapshot` normalizes a documented sample shape. The [usage command](https://antigravity.google/docs/cli/commands/usage/) supports JSON, but its actual output shape still needs an authorized device test. These coding-plan limits are not Gemini Apps quota.
 - **Grok**: consumer quota may be viewed on supported surfaces; no verified programmatic consumer meter yet. Manual snapshots only. The API billing adapter is separate.
+
+
+## Directory links
+
+[ToolIndex](https://toolindex.org/) — directory of developer and AI agent tools.
