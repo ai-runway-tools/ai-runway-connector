@@ -1,8 +1,8 @@
 """Build a deterministic allowlisted ZIP. No network or credentials."""
 import argparse,hashlib,io,json,zipfile
 from pathlib import Path
-VERSION="0.1.0-alpha.1";BASENAME=f"ai-runway-connector-v{VERSION}"
-FILES=("CONTRIBUTING.md","LICENSE","QUICKSTART.md","README.md","SECURITY.md","VERSION","collect_codex.py","events_transport.py","fixture.json","make_release.py","normalize.py","quickstart.py","server.py","setup_connector.py","subscription_normalize.py","test_events_transport.py","test_normalize.py","test_quickstart.py","test_release.py","test_server.py","test_setup.py","test_subscription.py")
+VERSION="0.1.0-alpha.2";BASENAME=f"ai-runway-connector-v{VERSION}"
+FILES=("CONTRIBUTING.md","LICENSE","QUICKSTART.md","README.md","SECURITY.md","VERSION","collect_codex.py","events_transport.py","fixture.json","make_release.py","normalize.py","quickstart.py","server.py","setup_connector.py","subscription_normalize.py","statusline.py","test_statusline.py","test_events_transport.py","test_normalize.py","test_quickstart.py","test_release.py","test_server.py","test_setup.py","test_subscription.py")
 MAX_FILE=1024*1024
 def sha(data):return hashlib.sha256(data).hexdigest()
 def read_files(root):

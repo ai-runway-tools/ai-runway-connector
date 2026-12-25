@@ -5,7 +5,7 @@
 ## Start here
 
 - [Free web calculator](https://ai-runway.goodbluff18.chatgpt.site/#calculator) — no installation.
-- [One-command synthetic demo and optional local MCP](QUICKSTART.md). Native automatic account pairing and push are not available in this alpha.
+- [One-command synthetic demo and optional local MCP](QUICKSTART.md). Optional experimental Claude Code and Antigravity CLI status-line warnings are documented in QUICKSTART.md. Native automatic account pairing and push are not available in this alpha.
 
 A privacy-conscious, monitor-only local connector for AI quota runway planning. This repository contains no hosted private account backend or user data. Provider API billing and consumer subscription quotas are distinct. Live account pairing is experimental and should be verified locally.
 

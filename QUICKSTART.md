@@ -26,4 +26,22 @@ Replace Plus with the correct plan. The handoff validates an observation five mi
 Normalized collector snapshots are not interchangeable with the local MCP history schema; that requires actual same-unit historical burn readings. Do not invent history.
 
 ## Integrity and tests
-Compare the ZIP SHA-256 with the published checksum. Windows: `Get-FileHash .\ai-runway-connector-v0.1.0-alpha.1.zip -Algorithm SHA256`. macOS: `shasum -a 256 ai-runway-connector-v0.1.0-alpha.1.zip`. Linux: `sha256sum ai-runway-connector-v0.1.0-alpha.1.zip`. RELEASE-MANIFEST.json identifies allowed files and individual digests. Run `python3 -B -m unittest -v` (or py -3 on Windows). MIT, monitor-only, no automatic pairing or push in this release.
+Compare the ZIP SHA-256 with the published checksum. Windows: `Get-FileHash .\ai-runway-connector-v0.1.0-alpha.2.zip -Algorithm SHA256`. macOS: `shasum -a 256 ai-runway-connector-v0.1.0-alpha.2.zip`. Linux: `sha256sum ai-runway-connector-v0.1.0-alpha.2.zip`. RELEASE-MANIFEST.json identifies allowed files and individual digests. Run `python3 -B -m unittest -v` (or py -3 on Windows). MIT, monitor-only, no automatic pairing or push in this release.
+
+## Optional native CLI status-line warning (experimental)
+
+Claude Code and Antigravity CLI documented status-line hooks can display usage and monitor-only pace warnings from their own metadata, without any new model calls. Do not overwrite an existing custom status line; review and merge or chain the command. This has been tested against synthetic fixtures, not live signed-in clients. Claude data may only appear after a response. Missing or expired windows show unavailable. The pace estimate is straight-line, not a confidence interval; gateway spend percentages are separate from quota and are not billed amounts.
+
+Claude Code settings, optional setup:
+
+```json
+{"statusLine":{"type":"command","command":"python3 -B \"/absolute/path/ai-runway/statusline.py\" --provider claude --plan Pro"}}
+```
+
+Antigravity CLI settings (~/.gemini/antigravity-cli/settings.json):
+
+```json
+{"statusLine":{"type":"command","command":"python3 -B \"/absolute/path/ai-runway/statusline.py\" --provider antigravity --plan Pro","stack_with_default":true}}
+```
+
+Replace plan and Python launcher as appropriate. See https://code.claude.com/docs/en/statusline and https://antigravity.google/docs/cli/statusline/. No remote push or provider auto-sync.
