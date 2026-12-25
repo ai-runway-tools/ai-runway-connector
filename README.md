@@ -2,6 +2,11 @@
 
 [Try the free calculator](https://ai-runway.goodbluff18.chatgpt.site/) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
 
+## Start here
+
+- [Free web calculator](https://ai-runway.goodbluff18.chatgpt.site/#calculator) — no installation.
+- [One-command synthetic demo and optional local MCP](QUICKSTART.md). Native automatic account pairing and push are not available in this alpha.
+
 A privacy-conscious, monitor-only local connector for AI quota runway planning. This repository contains no hosted private account backend or user data. Provider API billing and consumer subscription quotas are distinct. Live account pairing is experimental and should be verified locally.
 
 # AI Runway — local developer connector alpha
@@ -31,11 +36,10 @@ Assisted installation (Windows/macOS/Linux with Python and the selected vendor C
 Review the dry-run command; add --apply only if you choose to modify that client's MCP configuration. Uses the client’s standard listing/add command, refuses overwriting ai-runway, never passes auto-trust flags or signs into providers. Bundled fixture is synthetic; choose --metadata /path/authorized.json for fresh user-import data. Client configuration syntax is documented and generated command tests passed; actual installations on those clients are not yet verified. The hosted ChatGPT Site plugin is separate, available in its owner's Plugins.
 
 ### Subscription allowance collection (local alpha)
-- **Codex**: on a device you have selected and signed into, run `python collect_codex.py --plan Plus`. The official [Codex App Server](https://learn.chatgpt.com/docs/app-server) supports `account/rateLimits/read` and optional `account/usage/read`. The collector outputs only normalized account allowance metadata; use the snapshot portion to import. Optional `--include-daily` is reported activity tokens, not bills or quota. Select and verify the account locally before import. No upload, login, session history or model invocation. Tested with fixtures; signed-in end-to-end test pending.
+- **Codex**: on a device you have selected and signed into, run `python collect_codex.py --plan Plus`. The official [Codex App Server](https://learn.chatgpt.com/docs/app-server) supports `account/rateLimits/read` and optional `account/usage/read`. The collector outputs only normalized account allowance metadata; use the local manual quickstart handoff (see QUICKSTART.md); it is not directly compatible with the MCP historical burn schema. Optional `--include-daily` is reported activity tokens, not bills or quota. Select and verify the account locally before import. No upload, login, session history or model invocation. Tested with fixtures; signed-in end-to-end test pending.
 - **Claude Code**: the [documented statusline](https://code.claude.com/docs/en/statusline) supplies five-hour/seven-day percentages and reset timestamps on eligible plans after a response. `claude_snapshot` normalizes only these fields. Actual statusline installation and account testing pending; no changes to current user settings.
 - **Google Antigravity**: [statusline metadata](https://antigravity.google/docs/cli/statusline/) has eligible model-group quota windows. `antigravity_status_snapshot` normalizes a documented sample shape. The [usage command](https://antigravity.google/docs/cli/commands/usage/) supports JSON, but its actual output shape still needs an authorized device test. These coding-plan limits are not Gemini Apps quota.
 - **Grok**: consumer quota may be viewed on supported surfaces; no verified programmatic consumer meter yet. Manual snapshots only. The API billing adapter is separate.
-
 
 ## Directory links
 
