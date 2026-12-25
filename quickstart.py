@@ -1,7 +1,7 @@
 """First-use offline demo; explicit, local-only allowance snapshot handoff."""
 import argparse, datetime as dt, json, math, pathlib, sys
 from server import dispatch, load, stamp
-VERSION = "0.1.0-alpha.2"
+VERSION = "0.1.0-alpha.3"
 FIXTURE_TIME = "2026-12-25T00:00:00Z"
 PUBLIC_CALCULATOR = "https://ai-runway.goodbluff18.chatgpt.site/#calculator"
 MAX_BYTES = 1024 * 1024

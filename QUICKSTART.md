@@ -26,7 +26,7 @@ Replace Plus with the correct plan. The handoff validates an observation five mi
 Normalized collector snapshots are not interchangeable with the local MCP history schema; that requires actual same-unit historical burn readings. Do not invent history.
 
 ## Integrity and tests
-Compare the ZIP SHA-256 with the published checksum. Windows: `Get-FileHash .\ai-runway-connector-v0.1.0-alpha.2.zip -Algorithm SHA256`. macOS: `shasum -a 256 ai-runway-connector-v0.1.0-alpha.2.zip`. Linux: `sha256sum ai-runway-connector-v0.1.0-alpha.2.zip`. RELEASE-MANIFEST.json identifies allowed files and individual digests. Run `python3 -B -m unittest -v` (or py -3 on Windows). MIT, monitor-only, no automatic pairing or push in this release.
+Compare the ZIP SHA-256 with the published checksum. Windows: `Get-FileHash .\ai-runway-connector-v0.1.0-alpha.3.zip -Algorithm SHA256`. macOS: `shasum -a 256 ai-runway-connector-v0.1.0-alpha.3.zip`. Linux: `sha256sum ai-runway-connector-v0.1.0-alpha.3.zip`. RELEASE-MANIFEST.json identifies allowed files and individual digests. Run `python3 -B -m unittest -v` (or py -3 on Windows). MIT, monitor-only, no automatic pairing or push in this release.
 
 ## Optional native CLI status-line warning (experimental)
 
@@ -45,3 +45,7 @@ Antigravity CLI settings (~/.gemini/antigravity-cli/settings.json):
 ```
 
 Replace plan and Python launcher as appropriate. See https://code.claude.com/docs/en/statusline and https://antigravity.google/docs/cli/statusline/. No remote push or provider auto-sync.
+
+## Experimental Antigravity CLI quota check (optional)
+
+On a selected, already signed-in account, Antigravity v1.5.22+ supports its official quota-only command. AI Runway accepts only a provisional JSON wrapper and has not verified a real account. Follow [ANTIGRAVITY.md](ANTIGRAVITY.md) for explicit local collection, validation and limitations; unrecognized or unsupported output fails closed. No data upload, provider pairing or background monitoring is enabled.
