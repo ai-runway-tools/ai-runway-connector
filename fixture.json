@@ -1,0 +1,1 @@
+{"source_type":"synthetic","providers":{"example":{"weekly":{"unit":"quota_units","used":40,"limit":100,"observed_utc":"2026-12-25T00:00:00Z","reset_utc":"2026-12-27T00:00:00Z","daily_burn":[10,12,8,20,15]}}}}

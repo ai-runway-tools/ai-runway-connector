@@ -1,0 +1,2 @@
+# Security
+The connector is a read-only local prototype. It processes explicit metadata only; do not provide credentials, private chat contents or actual unredacted usage in issues. For security issues, avoid publishing exploit details or private information: request a private maintainer contact in the repository without disclosing the sensitive details. Account pairing and live webhook delivery are not generally available, and no automated upload is implemented.
